@@ -23,7 +23,7 @@ This repository contains the IEEEtran research paper, micro-batched hardware ben
 | **Micro-Batched Atomics ($K=32$, $N=4$ cores)** | p99 / p99.9 Tail | `317.13` / `421.88 ns` | **`155.09`** / **`172.45 ns`** | **2.04× / 2.45× lower tail** |
 | **128-bit CAS `opal_lifo_pop_atomic` ($T=2$)** | Pop+Push Latency | `180.4 ± 4.8 ns` | **`32.6 ± 0.5 ns`** | **5.53× speedup** |
 | **128-bit CAS `opal_lifo_pop_atomic` ($T=4, 8$)** | Pop+Push Latency | `168.8` / `165.8 ns` | **`34.0`** / **`38.2 ns`** | **4.96× / 4.34× speedup** |
-| **`mca_part_persist_progress` (`FEAT_LRCPC ldapr`)** | `MPI_Test()` Poll (`MPI_THREAD_MULTIPLE`) | `57.05 ± 0.23 ns` | **`27.20 ± 0.75 ns`** | **2.10× faster (-52.3%)** |
+| **`mca_part_persist_progress` (`FEAT_LRCPC ldapr`)** | `MPI_Test()` Poll (`MPI_THREAD_MULTIPLE`) | `57.05 ± 0.23 ns` | **`27.93 ± 0.98 ns`** | **2.04× faster (-51.0%)** |
 | **Multi-Pair Saturation (`osu_mbw_mr`, 4 ranks)** | Regression Sanity Check | — | **`31.52 GB/s`** @ 256 KB | **10.20M msgs/sec** @ 4 B |
 
 ### Upstream Open MPI v6.0 Patches

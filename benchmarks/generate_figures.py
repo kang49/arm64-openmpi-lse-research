@@ -119,8 +119,8 @@ ax1.legend(loc='upper left', fontsize=7.3, frameon=True)
 
 # Subplot (b): MPI_Test() Non-Blocking Progress Poll Latency (MPI_THREAD_MULTIPLE, M=5)
 cats = ['Unpatched v6.0\n(2x ldaddal + pthread_mutex)', 'Patched v6.0\n(FEAT_LRCPC ldapr Guard)']
-test_means = [57.05, 27.20]
-test_stds  = [0.23,  0.75]
+test_means = [57.05, 27.93]
+test_stds  = [0.23,  0.98]
 cols = ['#d32f2f', '#2e7d32']
 
 bx = np.arange(len(cats))
@@ -128,7 +128,7 @@ bars = ax2.bar(bx, test_means, yerr=test_stds, capsize=5, width=0.45, color=cols
 for bar, m, s in zip(bars, test_means, test_stds):
     ax2.text(bar.get_x() + bar.get_width()/2, m + s + 1.5, f'{m:.2f} ± {s:.2f} ns', ha='center', va='bottom', fontsize=9.2, fontweight='bold')
 
-ax2.annotate('-52.3% Poll Latency\n(2.10x Faster MPI_Test!)\n& -38.29% CPU Spin Waste',
+ax2.annotate('-51.0% Poll Latency\n(2.04x Faster MPI_Test!)\n& -38.29% CPU Spin Waste',
              xy=(1.0, 34), xytext=(0.75, 50),
              arrowprops=dict(arrowstyle='->', color='#2e7d32', lw=1.6),
              fontsize=8.5, fontweight='bold', color='#2e7d32', ha='center',
